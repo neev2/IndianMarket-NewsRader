@@ -10,12 +10,6 @@ Pulls live news from verified Indian financial media and official regulators (RB
 - **Direct TradingView Integration:** Click any NSE ticker badge on the dashboard to open its chart on TradingView.
 - **Auto-Updated 4x Daily (IST):** Scheduled on trading days at 08:00 AM, 11:30 AM, 04:00 PM, and 08:00 PM IST.
 
-## Quick Deploy on GitHub Pages
-1. Upload all files (including `.github/workflows/radar.yml`) to a **public** GitHub repository.
-2. Go to **Settings → Actions → General → Workflow permissions** → choose **Read and write permissions** → Save.
-3. Go to **Settings → Pages → Build and deployment → Source** → choose **GitHub Actions**.
-4. Go to **Actions → India Market Radar Pipeline & Deploy → Run workflow**.
-5. Open your live site at `https://<your-username>.github.io/<your-repo-name>/`.
 
 ## Local Run
 ```bash
