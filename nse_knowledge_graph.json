@@ -1,0 +1,990 @@
+{
+  "sectors": {
+    "NIFTY BANK": {
+      "keywords": [
+        "rbi",
+        "repo rate",
+        "crr",
+        "slr",
+        "nim",
+        "credit growth",
+        "npa",
+        "casa",
+        "private bank",
+        "deposit",
+        "liquidity",
+        "lending rate",
+        "banking"
+      ],
+      "stocks": [
+        {
+          "symbol": "HDFCBANK",
+          "name": "HDFC Bank",
+          "aliases": [
+            "hdfc bank",
+            "hdfcbank"
+          ]
+        },
+        {
+          "symbol": "ICICIBANK",
+          "name": "ICICI Bank",
+          "aliases": [
+            "icici bank",
+            "icicibank"
+          ]
+        },
+        {
+          "symbol": "AXISBANK",
+          "name": "Axis Bank",
+          "aliases": [
+            "axis bank",
+            "axisbank"
+          ]
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank",
+          "aliases": [
+            "kotak bank",
+            "kotak mahindra"
+          ]
+        },
+        {
+          "symbol": "INDUSINDBK",
+          "name": "IndusInd Bank",
+          "aliases": [
+            "indusind"
+          ]
+        },
+        {
+          "symbol": "AUBANK",
+          "name": "AU Small Finance Bank",
+          "aliases": [
+            "au small finance",
+            "au bank"
+          ]
+        },
+        {
+          "symbol": "FEDERALBNK",
+          "name": "Federal Bank",
+          "aliases": [
+            "federal bank"
+          ]
+        }
+      ]
+    },
+    "NIFTY PSU BANK": {
+      "keywords": [
+        "psu bank",
+        "public sector bank",
+        "sbi",
+        "treasury gains",
+        "g-sec yield",
+        "recapitalisation",
+        "bad bank"
+      ],
+      "stocks": [
+        {
+          "symbol": "SBIN",
+          "name": "State Bank of India",
+          "aliases": [
+            "sbi",
+            "state bank of india"
+          ]
+        },
+        {
+          "symbol": "BANKBARODA",
+          "name": "Bank of Baroda",
+          "aliases": [
+            "bank of baroda",
+            "bob"
+          ]
+        },
+        {
+          "symbol": "PNB",
+          "name": "Punjab National Bank",
+          "aliases": [
+            "pnb",
+            "punjab national bank"
+          ]
+        },
+        {
+          "symbol": "CANBK",
+          "name": "Canara Bank",
+          "aliases": [
+            "canara bank"
+          ]
+        }
+      ]
+    },
+    "NIFTY FIN SERVICE": {
+      "keywords": [
+        "nbfc",
+        "microfinance",
+        "gold loan",
+        "insurance",
+        "irdai",
+        "sebi",
+        "brokerage",
+        "exchange",
+        "f&o",
+        "demat",
+        "amc",
+        "mutual fund"
+      ],
+      "stocks": [
+        {
+          "symbol": "BAJFINANCE",
+          "name": "Bajaj Finance",
+          "aliases": [
+            "bajaj finance"
+          ]
+        },
+        {
+          "symbol": "JIOFIN",
+          "name": "Jio Financial",
+          "aliases": [
+            "jio financial",
+            "jiofin"
+          ]
+        },
+        {
+          "symbol": "SHRIRAMFIN",
+          "name": "Shriram Finance",
+          "aliases": [
+            "shriram finance"
+          ]
+        },
+        {
+          "symbol": "BSE",
+          "name": "BSE Ltd",
+          "aliases": [
+            "bse",
+            "bombay stock exchange"
+          ]
+        },
+        {
+          "symbol": "CDSL",
+          "name": "CDSL",
+          "aliases": [
+            "cdsl"
+          ]
+        },
+        {
+          "symbol": "MCX",
+          "name": "MCX India",
+          "aliases": [
+            "mcx"
+          ]
+        },
+        {
+          "symbol": "ANGELONE",
+          "name": "Angel One",
+          "aliases": [
+            "angel one"
+          ]
+        },
+        {
+          "symbol": "MUTHOOTFIN",
+          "name": "Muthoot Finance",
+          "aliases": [
+            "muthoot"
+          ]
+        }
+      ]
+    },
+    "NIFTY IT": {
+      "keywords": [
+        "us fed",
+        "it services",
+        "deal win",
+        "tcv",
+        "ai deal",
+        "genai",
+        "h1b",
+        "visa",
+        "usd/inr",
+        "rupee depreciation",
+        "bfsi spending",
+        "attrition",
+        "software export"
+      ],
+      "stocks": [
+        {
+          "symbol": "TCS",
+          "name": "TCS",
+          "aliases": [
+            "tcs",
+            "tata consultancy"
+          ]
+        },
+        {
+          "symbol": "INFY",
+          "name": "Infosys",
+          "aliases": [
+            "infosys",
+            "infy"
+          ]
+        },
+        {
+          "symbol": "HCLTECH",
+          "name": "HCLTech",
+          "aliases": [
+            "hcl tech",
+            "hcltech"
+          ]
+        },
+        {
+          "symbol": "WIPRO",
+          "name": "Wipro",
+          "aliases": [
+            "wipro"
+          ]
+        },
+        {
+          "symbol": "TECHM",
+          "name": "Tech Mahindra",
+          "aliases": [
+            "tech mahindra",
+            "techm"
+          ]
+        },
+        {
+          "symbol": "PERSISTENT",
+          "name": "Persistent Systems",
+          "aliases": [
+            "persistent systems",
+            "persistent"
+          ]
+        },
+        {
+          "symbol": "COFORGE",
+          "name": "Coforge",
+          "aliases": [
+            "coforge"
+          ]
+        },
+        {
+          "symbol": "KPITTECH",
+          "name": "KPIT Technologies",
+          "aliases": [
+            "kpit"
+          ]
+        }
+      ]
+    },
+    "NIFTY PHARMA": {
+      "keywords": [
+        "usfda",
+        "form 483",
+        "oai",
+        "vai",
+        "eir",
+        "anda",
+        "cdmo",
+        "api",
+        "generic drug",
+        "biosimilar",
+        "pharma",
+        "drug approval",
+        "glp-1",
+        "tariff on pharma"
+      ],
+      "stocks": [
+        {
+          "symbol": "SUNPHARMA",
+          "name": "Sun Pharma",
+          "aliases": [
+            "sun pharma",
+            "sun pharmaceutical"
+          ]
+        },
+        {
+          "symbol": "DRREDDY",
+          "name": "Dr. Reddy's",
+          "aliases": [
+            "dr reddy",
+            "dr. reddy"
+          ]
+        },
+        {
+          "symbol": "CIPLA",
+          "name": "Cipla",
+          "aliases": [
+            "cipla"
+          ]
+        },
+        {
+          "symbol": "DIVISLAB",
+          "name": "Divi's Labs",
+          "aliases": [
+            "divi's",
+            "divis lab"
+          ]
+        },
+        {
+          "symbol": "LUPIN",
+          "name": "Lupin",
+          "aliases": [
+            "lupin"
+          ]
+        },
+        {
+          "symbol": "AUROPHARMA",
+          "name": "Aurobindo Pharma",
+          "aliases": [
+            "aurobindo"
+          ]
+        },
+        {
+          "symbol": "TORNTPHARM",
+          "name": "Torrent Pharma",
+          "aliases": [
+            "torrent pharma"
+          ]
+        }
+      ]
+    },
+    "NIFTY AUTO": {
+      "keywords": [
+        "auto sales",
+        "ev",
+        "electric vehicle",
+        "fame",
+        "pm e-drive",
+        "two-wheeler",
+        "tractor",
+        "pv sales",
+        "commercial vehicle",
+        "battery",
+        "semiconductor",
+        "tyre",
+        "automobile"
+      ],
+      "stocks": [
+        {
+          "symbol": "TATAMOTORS",
+          "name": "Tata Motors",
+          "aliases": [
+            "tata motors"
+          ]
+        },
+        {
+          "symbol": "M&M",
+          "name": "Mahindra & Mahindra",
+          "aliases": [
+            "mahindra",
+            "m&m"
+          ]
+        },
+        {
+          "symbol": "MARUTI",
+          "name": "Maruti Suzuki",
+          "aliases": [
+            "maruti",
+            "maruti suzuki"
+          ]
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "name": "Bajaj Auto",
+          "aliases": [
+            "bajaj auto"
+          ]
+        },
+        {
+          "symbol": "EICHERMOT",
+          "name": "Eicher Motors",
+          "aliases": [
+            "eicher",
+            "royal enfield"
+          ]
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "name": "TVS Motor",
+          "aliases": [
+            "tvs motor"
+          ]
+        },
+        {
+          "symbol": "HEROMOTOCO",
+          "name": "Hero MotoCorp",
+          "aliases": [
+            "hero motocorp"
+          ]
+        }
+      ]
+    },
+    "NIFTY DEFENCE": {
+      "keywords": [
+        "defence",
+        "defense",
+        "dac",
+        "ministry of defence",
+        "mod",
+        "indigenisation",
+        "fighter jet",
+        "missile",
+        "warship",
+        "drone",
+        "aerospace",
+        "order book",
+        "drdo"
+      ],
+      "stocks": [
+        {
+          "symbol": "HAL",
+          "name": "Hindustan Aeronautics",
+          "aliases": [
+            "hal",
+            "hindustan aeronautics"
+          ]
+        },
+        {
+          "symbol": "BEL",
+          "name": "Bharat Electronics",
+          "aliases": [
+            "bharat electronics",
+            "bel "
+          ]
+        },
+        {
+          "symbol": "MAZDOCK",
+          "name": "Mazagon Dock",
+          "aliases": [
+            "mazagon dock",
+            "mazdock"
+          ]
+        },
+        {
+          "symbol": "BDL",
+          "name": "Bharat Dynamics",
+          "aliases": [
+            "bharat dynamics",
+            "bdl"
+          ]
+        },
+        {
+          "symbol": "SOLARINDS",
+          "name": "Solar Industries",
+          "aliases": [
+            "solar industries"
+          ]
+        },
+        {
+          "symbol": "COCHINSHIP",
+          "name": "Cochin Shipyard",
+          "aliases": [
+            "cochin shipyard"
+          ]
+        }
+      ]
+    },
+    "NIFTY ENERGY & POWER": {
+      "keywords": [
+        "power",
+        "renewable",
+        "solar",
+        "wind",
+        "grid",
+        "transmission",
+        "thermal",
+        "nuclear",
+        "coal",
+        "electricity",
+        "ppa",
+        "bess",
+        "smart meter",
+        "green hydrogen"
+      ],
+      "stocks": [
+        {
+          "symbol": "NTPC",
+          "name": "NTPC",
+          "aliases": [
+            "ntpc"
+          ]
+        },
+        {
+          "symbol": "POWERGRID",
+          "name": "Power Grid",
+          "aliases": [
+            "power grid",
+            "powergrid"
+          ]
+        },
+        {
+          "symbol": "TATAPOWER",
+          "name": "Tata Power",
+          "aliases": [
+            "tata power"
+          ]
+        },
+        {
+          "symbol": "ADANIGREEN",
+          "name": "Adani Green",
+          "aliases": [
+            "adani green"
+          ]
+        },
+        {
+          "symbol": "SUZLON",
+          "name": "Suzlon Energy",
+          "aliases": [
+            "suzlon"
+          ]
+        },
+        {
+          "symbol": "PFC",
+          "name": "PFC",
+          "aliases": [
+            "power finance corp",
+            "pfc"
+          ]
+        },
+        {
+          "symbol": "RECLTD",
+          "name": "REC Ltd",
+          "aliases": [
+            "rec ltd",
+            "rural electrification"
+          ]
+        }
+      ]
+    },
+    "NIFTY OIL & GAS": {
+      "keywords": [
+        "crude oil",
+        "brent",
+        "opec",
+        "grm",
+        "refining",
+        "windfall tax",
+        "omc",
+        "petrol",
+        "diesel",
+        "cng",
+        "png",
+        "lng",
+        "natural gas",
+        "strait of hormuz"
+      ],
+      "stocks": [
+        {
+          "symbol": "RELIANCE",
+          "name": "Reliance Industries",
+          "aliases": [
+            "reliance industries",
+            "ril",
+            "reliance"
+          ]
+        },
+        {
+          "symbol": "ONGC",
+          "name": "ONGC",
+          "aliases": [
+            "ongc"
+          ]
+        },
+        {
+          "symbol": "BPCL",
+          "name": "BPCL",
+          "aliases": [
+            "bpcl",
+            "bharat petroleum"
+          ]
+        },
+        {
+          "symbol": "IOC",
+          "name": "Indian Oil",
+          "aliases": [
+            "indian oil",
+            "iocl"
+          ]
+        },
+        {
+          "symbol": "HINDPETRO",
+          "name": "HPCL",
+          "aliases": [
+            "hpcl",
+            "hindustan petroleum"
+          ]
+        },
+        {
+          "symbol": "GAIL",
+          "name": "GAIL India",
+          "aliases": [
+            "gail"
+          ]
+        }
+      ]
+    },
+    "NIFTY METAL": {
+      "keywords": [
+        "steel",
+        "aluminium",
+        "copper",
+        "zinc",
+        "iron ore",
+        "coking coal",
+        "safeguard duty",
+        "anti-dumping",
+        "china stimulus",
+        "lme",
+        "mining",
+        "metal"
+      ],
+      "stocks": [
+        {
+          "symbol": "TATASTEEL",
+          "name": "Tata Steel",
+          "aliases": [
+            "tata steel"
+          ]
+        },
+        {
+          "symbol": "JSWSTEEL",
+          "name": "JSW Steel",
+          "aliases": [
+            "jsw steel"
+          ]
+        },
+        {
+          "symbol": "HINDALCO",
+          "name": "Hindalco",
+          "aliases": [
+            "hindalco"
+          ]
+        },
+        {
+          "symbol": "VEDL",
+          "name": "Vedanta",
+          "aliases": [
+            "vedanta"
+          ]
+        },
+        {
+          "symbol": "JINDALSTEL",
+          "name": "Jindal Steel",
+          "aliases": [
+            "jindal steel",
+            "jspl"
+          ]
+        },
+        {
+          "symbol": "NATIONALUM",
+          "name": "NALCO",
+          "aliases": [
+            "nalco",
+            "national aluminium"
+          ]
+        }
+      ]
+    },
+    "NIFTY INFRA & RAIL": {
+      "keywords": [
+        "capex",
+        "highway",
+        "nhai",
+        "railway",
+        "kavach",
+        "vande bharat",
+        "metro",
+        "port",
+        "airport",
+        "epc",
+        "cement",
+        "infrastructure",
+        "cabinet approves",
+        "tender"
+      ],
+      "stocks": [
+        {
+          "symbol": "LT",
+          "name": "Larsen & Toubro",
+          "aliases": [
+            "l&t",
+            "larsen & toubro",
+            "larsen and toubro"
+          ]
+        },
+        {
+          "symbol": "ADANIPORTS",
+          "name": "Adani Ports",
+          "aliases": [
+            "adani ports"
+          ]
+        },
+        {
+          "symbol": "ULTRACEMCO",
+          "name": "UltraTech Cement",
+          "aliases": [
+            "ultratech"
+          ]
+        },
+        {
+          "symbol": "RVNL",
+          "name": "RVNL",
+          "aliases": [
+            "rvnl",
+            "rail vikas"
+          ]
+        },
+        {
+          "symbol": "IRFC",
+          "name": "IRFC",
+          "aliases": [
+            "irfc"
+          ]
+        },
+        {
+          "symbol": "SIEMENS",
+          "name": "Siemens India",
+          "aliases": [
+            "siemens"
+          ]
+        },
+        {
+          "symbol": "ABB",
+          "name": "ABB India",
+          "aliases": [
+            "abb india"
+          ]
+        }
+      ]
+    },
+    "NIFTY FMCG": {
+      "keywords": [
+        "fmcg",
+        "monsoon",
+        "rural demand",
+        "palm oil",
+        "inflation",
+        "cpi",
+        "consumer staples",
+        "gst rate",
+        "volume growth",
+        "quick commerce"
+      ],
+      "stocks": [
+        {
+          "symbol": "HINDUNILVR",
+          "name": "Hindustan Unilever",
+          "aliases": [
+            "hul",
+            "hindustan unilever"
+          ]
+        },
+        {
+          "symbol": "ITC",
+          "name": "ITC",
+          "aliases": [
+            "itc"
+          ]
+        },
+        {
+          "symbol": "NESTLEIND",
+          "name": "Nestle India",
+          "aliases": [
+            "nestle india"
+          ]
+        },
+        {
+          "symbol": "BRITANNIA",
+          "name": "Britannia",
+          "aliases": [
+            "britannia"
+          ]
+        },
+        {
+          "symbol": "TATACONSUM",
+          "name": "Tata Consumer",
+          "aliases": [
+            "tata consumer"
+          ]
+        },
+        {
+          "symbol": "DABUR",
+          "name": "Dabur",
+          "aliases": [
+            "dabur"
+          ]
+        },
+        {
+          "symbol": "VBL",
+          "name": "Varun Beverages",
+          "aliases": [
+            "varun beverages"
+          ]
+        }
+      ]
+    },
+    "NIFTY REALTY": {
+      "keywords": [
+        "real estate",
+        "housing",
+        "pre-sales",
+        "stamp duty",
+        "rera",
+        "commercial leasing",
+        "reit",
+        "mortgage",
+        "home loan",
+        "realty"
+      ],
+      "stocks": [
+        {
+          "symbol": "DLF",
+          "name": "DLF",
+          "aliases": [
+            "dlf"
+          ]
+        },
+        {
+          "symbol": "GODREJPROP",
+          "name": "Godrej Properties",
+          "aliases": [
+            "godrej properties"
+          ]
+        },
+        {
+          "symbol": "LODHA",
+          "name": "Macrotech (Lodha)",
+          "aliases": [
+            "lodha",
+            "macrotech"
+          ]
+        },
+        {
+          "symbol": "OBEROIRLTY",
+          "name": "Oberoi Realty",
+          "aliases": [
+            "oberoi realty"
+          ]
+        },
+        {
+          "symbol": "PRESTIGE",
+          "name": "Prestige Estates",
+          "aliases": [
+            "prestige estates"
+          ]
+        }
+      ]
+    },
+    "NIFTY TELECOM & TECH": {
+      "keywords": [
+        "telecom",
+        "tariff hike",
+        "arpu",
+        "5g",
+        "spectrum",
+        "trai",
+        "agr",
+        "data center",
+        "semiconductor",
+        "ems",
+        "pli",
+        "electronics manufacturing",
+        "quick commerce"
+      ],
+      "stocks": [
+        {
+          "symbol": "BHARTIARTL",
+          "name": "Bharti Airtel",
+          "aliases": [
+            "airtel",
+            "bharti airtel"
+          ]
+        },
+        {
+          "symbol": "IDEA",
+          "name": "Vodafone Idea",
+          "aliases": [
+            "vodafone idea",
+            "vi "
+          ]
+        },
+        {
+          "symbol": "DIXON",
+          "name": "Dixon Technologies",
+          "aliases": [
+            "dixon"
+          ]
+        },
+        {
+          "symbol": "KAYNES",
+          "name": "Kaynes Tech",
+          "aliases": [
+            "kaynes"
+          ]
+        },
+        {
+          "symbol": "ETERNAL",
+          "name": "Eternal (Zomato)",
+          "aliases": [
+            "zomato",
+            "blinkit",
+            "eternal"
+          ]
+        },
+        {
+          "symbol": "SWIGGY",
+          "name": "Swiggy",
+          "aliases": [
+            "swiggy",
+            "instamart"
+          ]
+        }
+      ]
+    },
+    "NIFTY CHEMICALS": {
+      "keywords": [
+        "specialty chemical",
+        "agrochemical",
+        "china dumping",
+        "refrigerant",
+        "fluorochemical",
+        "soda ash",
+        "crude derivative"
+      ],
+      "stocks": [
+        {
+          "symbol": "SRF",
+          "name": "SRF Ltd",
+          "aliases": [
+            "srf"
+          ]
+        },
+        {
+          "symbol": "PIIND",
+          "name": "PI Industries",
+          "aliases": [
+            "pi industries"
+          ]
+        },
+        {
+          "symbol": "DEEPAKNTR",
+          "name": "Deepak Nitrite",
+          "aliases": [
+            "deepak nitrite"
+          ]
+        },
+        {
+          "symbol": "NAVINFLUOR",
+          "name": "Navin Fluorine",
+          "aliases": [
+            "navin fluorine"
+          ]
+        },
+        {
+          "symbol": "PIDILITIND",
+          "name": "Pidilite",
+          "aliases": [
+            "pidilite"
+          ]
+        }
+      ]
+    }
+  }
+}
